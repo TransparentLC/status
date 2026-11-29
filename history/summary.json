@@ -136,16 +136,16 @@
     "url": "https://qsticker.akarin.dev/",
     "icon": "https://icons.duckduckgo.com/ip3/qsticker.akarin.dev.ico",
     "slug": "qsticker-archive",
-    "status": "down",
+    "status": "up",
     "uptime": "98.53%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "95.97%",
-    "uptimeMonth": "94.73%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "95.93%",
+    "uptimeMonth": "94.72%",
     "uptimeYear": "98.30%",
     "time": 1107,
-    "timeDay": 5818,
-    "timeWeek": 2644,
-    "timeMonth": 1396,
+    "timeDay": 4233,
+    "timeWeek": 2585,
+    "timeMonth": 1393,
     "timeYear": 1104,
     "dailyMinutesDown": {
       "2026-09-04": 254,
@@ -189,7 +189,7 @@
       "2026-11-25": 31,
       "2026-11-27": 115,
       "2026-11-26": 259,
-      "2026-11-29": 1
+      "2026-11-29": 5
     }
   },
   {
