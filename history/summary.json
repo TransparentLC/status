@@ -196,16 +196,16 @@
     "url": "https://fuwafuwa.akarin.dev/__dufs__/health",
     "icon": "https://icons.duckduckgo.com/ip3/fuwafuwa.akarin.dev.ico",
     "slug": "dufs-file-sharing",
-    "status": "down",
-    "uptime": "98.81%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "95.98%",
-    "uptimeMonth": "98.07%",
+    "status": "up",
+    "uptime": "98.80%",
+    "uptimeDay": "99.42%",
+    "uptimeWeek": "95.91%",
+    "uptimeMonth": "98.05%",
     "uptimeYear": "98.62%",
     "time": 937,
-    "timeDay": 2140,
-    "timeWeek": 3720,
-    "timeMonth": 1691,
+    "timeDay": 1972,
+    "timeWeek": 3619,
+    "timeMonth": 1683,
     "timeYear": 954,
     "dailyMinutesDown": {
       "2026-09-02": 331,
@@ -244,7 +244,7 @@
       "2026-11-25": 31,
       "2026-11-27": 115,
       "2026-11-26": 259,
-      "2026-11-29": 1
+      "2026-11-29": 8
     }
   }
 ]
