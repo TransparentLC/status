@@ -135,17 +135,17 @@
     "url": "https://qsticker.akarin.dev/",
     "icon": "https://icons.duckduckgo.com/ip3/qsticker.akarin.dev.ico",
     "slug": "qsticker-archive",
-    "status": "down",
-    "uptime": "98.59%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "97.99%",
+    "status": "up",
+    "uptime": "98.58%",
+    "uptimeDay": "99.15%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "97.96%",
     "uptimeYear": "98.30%",
-    "time": 1125,
-    "timeDay": 631,
-    "timeWeek": 1673,
-    "timeMonth": 2099,
-    "timeYear": 1143,
+    "time": 1126,
+    "timeDay": 1451,
+    "timeWeek": 1819,
+    "timeMonth": 2124,
+    "timeYear": 1145,
     "dailyMinutesDown": {
       "2026-09-04": 202,
       "2026-09-05": 232,
@@ -188,7 +188,7 @@
       "2026-11-27": 115,
       "2026-11-26": 259,
       "2026-11-30": 62,
-      "2026-12-15": 1
+      "2026-12-15": 12
     }
   },
   {
@@ -196,17 +196,17 @@
     "url": "https://fuwafuwa.akarin.dev/__dufs__/health",
     "icon": "https://icons.duckduckgo.com/ip3/fuwafuwa.akarin.dev.ico",
     "slug": "dufs-file-sharing",
-    "status": "down",
-    "uptime": "98.85%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.80%",
-    "uptimeYear": "98.62%",
-    "time": 950,
-    "timeDay": 663,
-    "timeWeek": 1548,
-    "timeMonth": 1838,
-    "timeYear": 973,
+    "status": "up",
+    "uptime": "98.84%",
+    "uptimeDay": "99.16%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "98.77%",
+    "uptimeYear": "98.61%",
+    "time": 953,
+    "timeDay": 2038,
+    "timeWeek": 1847,
+    "timeMonth": 1892,
+    "timeYear": 975,
     "dailyMinutesDown": {
       "2026-09-02": 277,
       "2026-09-03": 304,
@@ -245,7 +245,7 @@
       "2026-11-27": 115,
       "2026-11-26": 259,
       "2026-11-30": 66,
-      "2026-12-15": 1
+      "2026-12-15": 12
     }
   }
 ]
