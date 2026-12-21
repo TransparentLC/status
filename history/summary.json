@@ -4,24 +4,25 @@
     "url": "https://file.akarin.dev/api/v4/site/ping",
     "icon": "https://icons.duckduckgo.com/ip3/file.akarin.dev.ico",
     "slug": "cloudreve",
-    "status": "up",
+    "status": "down",
     "uptime": "99.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
-    "time": 995,
-    "timeDay": 411,
-    "timeWeek": 658,
-    "timeMonth": 600,
-    "timeYear": 930,
+    "time": 994,
+    "timeDay": 454,
+    "timeWeek": 642,
+    "timeMonth": 597,
+    "timeYear": 928,
     "dailyMinutesDown": {
       "2026-02-15": 24,
       "2026-03-14": 124,
       "2026-04-03": 15,
       "2026-07-11": 22,
       "2026-07-20": 87,
-      "2026-07-19": 395
+      "2026-07-19": 395,
+      "2026-12-21": 2
     }
   },
   {
@@ -47,10 +48,10 @@
     "url": "smtp.akarin.dev",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 144,
@@ -60,7 +61,8 @@
     "timeYear": 147,
     "dailyMinutesDown": {
       "2026-02-15": 24,
-      "2026-04-03": 15
+      "2026-04-03": 15,
+      "2026-12-21": 1
     }
   },
   {
@@ -68,22 +70,23 @@
     "url": "$SECRET_URL_HAKUREI",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "hakurei-shrine",
-    "status": "up",
+    "status": "down",
     "uptime": "99.44%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 814,
-    "timeDay": 387,
-    "timeWeek": 647,
-    "timeMonth": 583,
-    "timeYear": 762,
+    "time": 813,
+    "timeDay": 319,
+    "timeWeek": 608,
+    "timeMonth": 573,
+    "timeYear": 761,
     "dailyMinutesDown": {
       "2026-02-03": 20,
       "2026-02-04": 16,
       "2026-02-15": 24,
-      "2026-04-03": 15
+      "2026-04-03": 15,
+      "2026-12-21": 1
     }
   },
   {
