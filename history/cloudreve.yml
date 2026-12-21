@@ -1,7 +1,7 @@
 url: https://file.akarin.dev/api/v4/site/ping
-status: down
-code: 521
-responseTime: 497
-lastUpdated: 2026-12-21T02:46:33.119Z
+status: up
+code: 200
+responseTime: 669
+lastUpdated: 2026-12-21T02:51:59.314Z
 startTime: 2023-11-02T07:51:35.648Z
 generator: Upptime <https://github.com/upptime/upptime>
