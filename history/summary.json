@@ -4,24 +4,25 @@
     "url": "https://file.akarin.dev/api/v4/site/ping",
     "icon": "https://icons.duckduckgo.com/ip3/file.akarin.dev.ico",
     "slug": "cloudreve",
-    "status": "up",
+    "status": "down",
     "uptime": "99.10%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.76%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.87%",
-    "time": 985,
-    "timeDay": 406,
-    "timeWeek": 554,
-    "timeMonth": 589,
-    "timeYear": 920,
+    "time": 1063,
+    "timeDay": 19719,
+    "timeWeek": 4402,
+    "timeMonth": 1628,
+    "timeYear": 1018,
     "dailyMinutesDown": {
       "2026-02-15": 24,
       "2026-03-14": 124,
       "2026-04-03": 15,
       "2026-07-11": 22,
       "2026-07-20": 87,
-      "2026-07-19": 395
+      "2026-07-19": 395,
+      "2026-12-30": 18
     }
   },
   {
@@ -29,29 +30,31 @@
     "url": "$SECRET_URL_FRP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "frp-tunnel",
-    "status": "up",
+    "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.05%",
+    "uptimeWeek": "99.86%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "100.00%",
     "time": 142,
     "timeDay": 99,
     "timeWeek": 123,
     "timeMonth": 127,
     "timeYear": 145,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-30": 14
+    }
   },
   {
     "name": "Mail server",
     "url": "smtp.akarin.dev",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.99%",
     "time": 143,
     "timeDay": 98,
@@ -60,7 +63,8 @@
     "timeYear": 147,
     "dailyMinutesDown": {
       "2026-02-15": 24,
-      "2026-04-03": 15
+      "2026-04-03": 15,
+      "2026-12-30": 10
     }
   },
   {
@@ -68,22 +72,23 @@
     "url": "$SECRET_URL_HAKUREI",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "hakurei-shrine",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 803,
-    "timeDay": 420,
-    "timeWeek": 446,
-    "timeMonth": 557,
-    "timeYear": 752,
+    "uptimeDay": "99.48%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
+    "time": 882,
+    "timeDay": 19686,
+    "timeWeek": 4297,
+    "timeMonth": 1595,
+    "timeYear": 852,
     "dailyMinutesDown": {
       "2026-02-03": 20,
       "2026-02-04": 16,
       "2026-02-15": 24,
-      "2026-04-03": 15
+      "2026-04-03": 15,
+      "2026-12-30": 7
     }
   },
   {
@@ -91,21 +96,22 @@
     "url": "$SECRET_URL_MORIYA",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "moriya-shrine",
-    "status": "up",
+    "status": "down",
     "uptime": "99.53%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
-    "time": 487,
-    "timeDay": 322,
-    "timeWeek": 2864,
-    "timeMonth": 1171,
-    "timeYear": 504,
+    "time": 567,
+    "timeDay": 19656,
+    "timeWeek": 6477,
+    "timeMonth": 2317,
+    "timeYear": 606,
     "dailyMinutesDown": {
       "2026-02-03": 20,
       "2026-02-15": 24,
-      "2026-02-19": 20
+      "2026-02-19": 20,
+      "2026-12-30": 5
     }
   },
   {
@@ -113,9 +119,9 @@
     "url": "$SECRET_URL_HATH",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "hath",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
@@ -127,7 +133,8 @@
     "dailyMinutesDown": {
       "2026-04-21": 21,
       "2026-07-21": 64,
-      "2026-07-29": 120
+      "2026-07-29": 120,
+      "2026-12-30": 0
     }
   },
   {
@@ -145,7 +152,7 @@
     "timeDay": 580,
     "timeWeek": 728,
     "timeMonth": 1724,
-    "timeYear": 1135,
+    "timeYear": 1136,
     "dailyMinutesDown": {
       "2026-09-04": 100,
       "2026-09-05": 232,
@@ -205,11 +212,11 @@
     "uptimeWeek": "99.42%",
     "uptimeMonth": "99.67%",
     "uptimeYear": "98.63%",
-    "time": 980,
+    "time": 966,
     "timeDay": 547,
     "timeWeek": 653,
     "timeMonth": 1237,
-    "timeYear": 963,
+    "timeYear": 964,
     "dailyMinutesDown": {
       "2026-09-02": 147,
       "2026-09-03": 304,
