@@ -1,7 +1,7 @@
 url: $SECRET_URL_HAKUREI
-status: up
-code: 400
-responseTime: 420
-lastUpdated: 2026-12-29T23:03:47.877Z
+status: down
+code: 522
+responseTime: 38951
+lastUpdated: 2026-12-30T06:55:31.901Z
 startTime: 2025-03-09T04:55:00.536Z
 generator: Upptime <https://github.com/upptime/upptime>
