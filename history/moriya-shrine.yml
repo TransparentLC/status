@@ -1,7 +1,7 @@
 url: $SECRET_URL_MORIYA
-status: up
-code: 400
-responseTime: 322
-lastUpdated: 2026-12-29T23:03:48.228Z
+status: down
+code: 522
+responseTime: 38989
+lastUpdated: 2026-12-30T06:57:44.703Z
 startTime: 2025-03-09T04:55:01.354Z
 generator: Upptime <https://github.com/upptime/upptime>
